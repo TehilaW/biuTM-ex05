@@ -1,0 +1,9 @@
+crewai==0.11.2
+crewai-tools==0.0.1
+langchain-google-genai==0.0.11
+streamlit==1.58.0
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
+python-dotenv
+setuptools<70

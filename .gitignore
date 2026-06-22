@@ -1,0 +1,30 @@
+# Environment variables (API keys)
+.env
+
+# Python virtual environment
+.venv/
+env/
+venv/
+ENV/
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# macOS system files
+.DS_Store
+
+# Temporary logs
+agent_runtime.log
+
+# Credentials and tokens (Google API)
+token.json
+credentials.json
+client_secret*.json
+
+# University slides and large lesson recording files
+נספחים/
+docs/screenshots/hebrew_dashboard_screenshot_*.png
+docs/screenshots/english_dashboard_screenshot_*.png
+uploaded_images_preview.md
